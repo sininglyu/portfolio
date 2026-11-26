@@ -1,0 +1,38 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  title: string;
+  icon?: 'folder' | 'mail' | 'link';
+  id?: string;
+  class?: string;
+}
+const { title, icon = 'folder', id, class: className } = Astro.props;
+const headingId = `${id ?? title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-heading`;
+---
+
+<section class:list={['block', className]} id={id} aria-labelledby={headingId}>
+  <h2 class="block-head" id={headingId}>
+    <Icon name={icon} />
+    {title}
+  </h2>
+  <slot />
+</section>
+
+<style>
+  .block {
+    background: var(--block);
+    border-radius: 6px;
+    padding: 16px 20px 20px;
+  }
+  .block-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+    font-weight: 600;
+  }
+</style>

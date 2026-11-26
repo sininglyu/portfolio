@@ -1,0 +1,16 @@
+---
+interface Props {
+  id: string;
+  index: number;
+}
+const { id, index } = Astro.props;
+---
+
+<div
+  role="tabpanel"
+  id={`${id}-panel-${index}`}
+  aria-labelledby={`${id}-tab-${index}`}
+  hidden={index !== 0}
+>
+  <slot />
+</div>
