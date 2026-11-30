@@ -10,15 +10,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: 'Capsule',
-    description:
-      'Tap an NFC disc with your phone to open a shared memory album of photos, video and voice notes. Sole engineer on the full MVP.',
-    stack: ['React Native', 'Node', 'PostgreSQL', 'S3'],
-    tag: 'Mobile + Hardware',
-    featured: true,
-    href: '',
-  },
-  {
     name: 'LeadOps pipeline migration',
     description:
       'Moving a five-stage automated outreach pipeline at Voila onto its own deployed system. Led the migration plan.',
@@ -28,29 +19,30 @@ export const projects: Project[] = [
     href: '',
   },
   {
-    name: 'Golf ball flight simulator',
+    name: 'Dispersio v0.1',
     description:
-      'A 3D physics model of a golf shot with drag, spin lift and wind, checked against launch-monitor data.',
-    stack: ['TypeScript', 'Three.js', 'RK4'],
+      'A browser tool for plotting golf shot dispersion. Click the grid to log a shot, fine-tune its coordinates, edit it later, and export the pattern as an image.',
+    stack: ['JavaScript', 'SVG', 'HTML/CSS'],
+    tag: 'Golf + Web app',
+    featured: true,
+    href: 'https://github.com/sininglyu/dispersio0.1',
+  },
+  {
+    name: 'Golf ball flight engine',
+    description:
+      'A physics model of a golf drive with gravity, drag and Magnus lift from backspin, integrated in 1 ms steps. Drag alone costs over 100 yards and backspin wins it back.',
+    stack: ['Python', 'NumPy', 'Matplotlib'],
     tag: 'Simulation',
     featured: true,
-    href: '',
+    href: 'https://github.com/sininglyu/golfball-engine',
   },
   {
-    name: 'Edith',
+    name: 'WeDo Scratch editor fork',
     description:
-      'A local-first personal AI assistant with memory that runs on my own hardware, built into an arc reactor prop.',
-    stack: ['Ollama', 'Raspberry Pi'],
-    tag: 'AI',
+      'A Scratch fork for YouCanTech, a nonprofit teaching K-8 kids to code with LEGO robots. Strips the editor down to what WeDo 2.0 can use, with a large Bluetooth connect button, robot names so kids pick the right one in a full room, and clear connection errors. Runs as a web app on Android tablets, Chromebooks and Windows, and as an Android app.',
+    stack: ['JavaScript', 'React', 'Scratch GUI'],
+    tag: 'Education',
     featured: true,
-    href: '',
-  },
-  {
-    name: 'Returns OS',
-    description: 'Finds purchases in Gmail you can still return and tracks every return deadline.',
-    stack: ['Next.js', 'Prisma', 'PostgreSQL'],
-    tag: 'Web app',
-    featured: false,
-    href: '',
+    href: 'https://github.com/sininglyu/youcantech-editor',
   },
 ];

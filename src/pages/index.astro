@@ -12,10 +12,6 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const withBase = (path: string) => `${base}${path.replace(/^\//, '')}`;
 
 const skillGroups = Object.entries(skills);
-const projectViews = [
-  { name: 'Featured', list: projects.filter((p) => p.featured) },
-  { name: 'All projects', list: projects },
-];
 ---
 
 <Base>
@@ -53,15 +49,9 @@ const projectViews = [
     <hr />
 
     <Block title="Projects" id="projects">
-      <Tabs id="projects" label="Project filter" tabs={projectViews.map((v) => v.name)}>
-        {projectViews.map((v, i) => (
-          <TabPanel id="projects" index={i}>
-            <div class="cards">
-              {v.list.map((p) => <ProjectCard project={p} />)}
-            </div>
-          </TabPanel>
-        ))}
-      </Tabs>
+      <div class="cards">
+        {projects.map((p) => <ProjectCard project={p} />)}
+      </div>
     </Block>
 
     <hr />

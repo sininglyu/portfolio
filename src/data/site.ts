@@ -10,7 +10,7 @@ export const site = {
 
   intro: [
     'I’m a sophomore studying engineering and computer science at Swarthmore. I want to build hardware and software that solve real problems and hope to do that at scale.',
-    'Outside of golf, I compete as a Division III golfer for Swarthmore and love watching football, soccer, and basketball.',
+    'Outside of class, I compete as a Division III golfer for Swarthmore and love watching football, soccer, and basketball.',
   ],
 
   // Put your photo in public/ (e.g. public/photo.jpg) and set this to 'photo.jpg'.
@@ -24,8 +24,8 @@ export const site = {
   },
 
   links: [
-    { label: 'GitHub', text: 'github.com/your-handle', href: 'https://github.com/sininglyu' },
-    { label: 'LinkedIn', text: 'linkedin.com/in/your-handle', href: 'https://www.linkedin.com/in/sining-lyu/' },
+    { label: 'GitHub', text: 'github.com/sininglyu', href: 'https://github.com/sininglyu' },
+    { label: 'LinkedIn', text: 'linkedin.com/in/sining-lyu', href: 'https://www.linkedin.com/in/sining-lyu/' },
     // Put your resume at public/resume.pdf
     { label: 'Resume', text: 'Alex_Lyu_Resume.pdf', href: 'resume.pdf', internal: true },
   ],
