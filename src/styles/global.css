@@ -1,17 +1,17 @@
-/* Notion-style palette. Light and dark follow the visitor's system setting. */
+/* Chicago Bears palette: navy #050b17 and orange #c83803. Light and dark follow the visitor's system setting. */
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#ffffff, #191919);
-  --ink: light-dark(#37352f, #e3e2de);
-  --mute: light-dark(#787774, #9b9a97);
-  --block: light-dark(#f7f6f3, #202020);
-  --card: light-dark(#ffffff, #252525);
-  --line: light-dark(#e9e9e7, #2f2f2f);
-  --chip: light-dark(#f1f1ef, #2c2c2c);
-  --hover: light-dark(#efefed, #2a2a2a);
-  --btn: light-dark(#37352f, #e3e2de);
-  --btn-ink: light-dark(#ffffff, #191919);
-  --focus: #2383e2;
+  --bg: light-dark(#ffffff, #050b17);
+  --ink: light-dark(#050b17, #f1f3f7);
+  --mute: light-dark(#5b6678, #9aa5b8);
+  --block: light-dark(#f4f6fa, #0a1530);
+  --card: light-dark(#ffffff, #0e1d3a);
+  --line: light-dark(#dde2ea, #1d3254);
+  --chip: light-dark(#eef1f6, #14233f);
+  --hover: light-dark(#eef1f6, #10213e);
+  --btn: #c83803;
+  --btn-ink: #ffffff;
+  --focus: #c83803;
 }
 
 *,

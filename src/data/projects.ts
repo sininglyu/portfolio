@@ -6,17 +6,20 @@ export type Project = {
   featured: boolean;
   /** Link to a repo, demo or write-up. Leave empty for a card that doesn't link. */
   href?: string;
+  /** Optional preview image in public/ (e.g. 'projects/demo.gif'). */
+  image?: string;
+  imageAlt?: string;
 };
 
 export const projects: Project[] = [
   {
     name: 'LeadOps pipeline migration',
     description:
-      'Moving a five-stage automated outreach pipeline at Voila onto its own deployed system. Led the migration plan.',
+      'Moving a five-stage automated outreach pipeline at Voila onto its own deployed system. Led the migration plan, and it has shipped and is now in use by the company.',
     stack: ['Go', 'MySQL', 'Apache Pulsar'],
     tag: 'Internship',
     featured: true,
-    href: '',
+    href: 'https://voila.store',
   },
   {
     name: 'Dispersio v0.1',
@@ -35,6 +38,8 @@ export const projects: Project[] = [
     tag: 'Simulation',
     featured: true,
     href: 'https://github.com/sininglyu/golfball-engine',
+    image: 'projects/golf-engine.gif',
+    imageAlt: 'Animation of three simulated drives: no air, drag only, and drag plus spin',
   },
   {
     name: 'WeDo Scratch editor fork',

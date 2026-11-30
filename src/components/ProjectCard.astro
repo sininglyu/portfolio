@@ -7,6 +7,7 @@ interface Props {
 }
 const { project } = Astro.props;
 const Tag = project.href ? 'a' : 'div';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const external = project.href?.startsWith('http');
 ---
 
@@ -16,6 +17,9 @@ const external = project.href?.startsWith('http');
   target={external ? '_blank' : undefined}
   rel={external ? 'noopener noreferrer' : undefined}
 >
+  {project.image && (
+    <img class="shot" src={`${base}${project.image}`} alt={project.imageAlt ?? ''} loading="lazy" />
+  )}
   <h3 class="title"><Icon name="folder" size={16} />{project.name}</h3>
   <p class="desc">{project.description}</p>
   <p class="stack">{project.stack.join(' · ')}</p>
@@ -39,7 +43,16 @@ const external = project.href?.startsWith('http');
     transition: background 0.15s;
   }
   .card.link:hover {
+    border-color: #c83803;
     background: var(--hover);
+  }
+  .shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    margin-bottom: 4px;
   }
   .title {
     display: flex;
