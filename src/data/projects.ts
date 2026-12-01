@@ -15,7 +15,7 @@ export const projects: Project[] = [
   {
     name: 'LeadOps pipeline migration',
     description:
-      'Moving a five-stage automated outreach pipeline at Voila onto its own deployed system. Led the migration plan, and it has shipped and is now in use by the company.',
+      'Moving a seven-stage automated outreach pipeline at Voila onto its own deployed system. Led the migration plan, and it has shipped and is now in use by the company.',
     stack: ['Go', 'MySQL', 'Apache Pulsar'],
     tag: 'Internship',
     featured: true,
@@ -33,7 +33,7 @@ export const projects: Project[] = [
   {
     name: 'Golf ball flight engine',
     description:
-      'A physics model of a golf drive with gravity, drag and Magnus lift from backspin, integrated in 1 ms steps. Drag alone costs over 100 yards and backspin wins it back.',
+      'A physics model of a golf drive with gravity, drag and Magnus lift from backspin, integrated in 1 ms steps.',
     stack: ['Python', 'NumPy', 'Matplotlib'],
     tag: 'Simulation',
     featured: true,
@@ -49,5 +49,14 @@ export const projects: Project[] = [
     tag: 'Education',
     featured: true,
     href: 'https://github.com/sininglyu/youcantech-editor',
+  },
+  {
+    name: 'Swatmagotchi',
+    description:
+      'A digital pet on an OLED screen, driven by the sensors built into a Circuit Playground Express. It reacts to temperature, light, sound, shaking and petting, so students can explore what a microcontroller can sense.',
+    stack: ['CircuitPython', 'Circuit Playground Express', 'SSD1306 OLED', 'I2C'],
+    tag: 'Hardware',
+    featured: true,
+    href: '',
   },
 ];
