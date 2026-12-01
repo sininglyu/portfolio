@@ -48,7 +48,7 @@ export const projects: Project[] = [
     stack: ['JavaScript', 'React', 'Scratch GUI'],
     tag: 'Education',
     featured: true,
-    href: 'https://github.com/sininglyu/youcantech-editor',
+    href: 'https://youcantech.org',
   },
   {
     name: 'Swatmagotchi',
